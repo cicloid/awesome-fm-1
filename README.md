@@ -436,6 +436,7 @@ Stock updates and every custom installer go over USB-MIDI SysEx. If a flash fail
 - [Felucca BUILDING.md](https://github.com/hugelton/Felucca/blob/main/BUILDING.md) - How to build a Felucca-family firmware from source.
 - [fm1-nes APP_UPDATES](https://github.com/Keitark/fm1-nes/blob/main/APP_UPDATES.md) - How application-only updates preserve the stock bootloader.
 - [FM-1 Firmware Atlas](https://github.com/wero1414/atlas-fm-1) - Single-page [directory](https://wero1414.github.io/atlas-fm-1/) of known FM-1 firmwares with engines, MIDI, activity status and a six-step path for new owners. Data in `data/firmwares.json`. CC0.
+- [synthcoders.com](https://synthcoders.com/m-vave/fm-1) - Directory of custom firmware for the FM-1 and other synths, with about 250 FM-1 firmwares that install from the page over USB (Chrome or Edge), visitor ratings, a browser player for firmwares that run in an emulator, and credit and source links for every maker. Updated daily from GitHub.
 - [FM-1 learning handbook](https://github.com/itoyohane/fm1-learning-web) - Unofficial offline bilingual manual with tutorials for Felucca (v1.6.1), SLOOP (2.6) and official firmware, with search and key cheat sheets. [Read it](https://www.learnfm1.top). Chinese and English.
 - [FM-1 Lab](https://github.com/web255078-lab/fm1-lab) - Japanese interactive course on the FM-1 (16 chapters, about 11 hours) as an offline-capable static site with a connection diagnostic. Chapters 1-5 are finished and 6-16 are drafts. No licence stated.
 
