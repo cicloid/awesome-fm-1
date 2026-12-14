@@ -15,6 +15,7 @@ The FM-1 is a battery-powered, six-operator FM synthesizer with 32 algorithms, 2
 - [Custom firmware](#custom-firmware)
   - [Open source](#open-source)
   - [Closed source](#closed-source)
+  - [Camel Groove](https://github.com/JiannisCamel/camel-groove) - Five-part groovebox by JiannisCamel where techno meets rebetiko: 808, 303 acid, bass, VA/FM and synthesized bouzouki/baglamas/tzouras/guitar with kompania, plus SYNTH 3. Generates TECHNO and techno-rebetiko tracks (zeibekiko 9/8, Hijaz), with JAM/AUTO sections, 16 performance effects and 16 one-shot loops that follow the playing song. [Site, installer and browser emulator](https://camel-x0x.netlify.app/), [manual](https://camel-x0x.netlify.app/manual/en/). Built on X0X/Felucca. Beta, tested on a real FM-1. GPL-3.0-only.
   - [Not a synth](#not-a-synth)
 - [Reverse engineering and firmware development](#reverse-engineering-and-firmware-development)
 - [Firmware update and recovery](#firmware-update-and-recovery)
