@@ -45,7 +45,7 @@ The FM-1 is a battery-powered, six-operator FM synthesizer with 32 algorithms, 2
 
 ## Custom firmware
 
-All of these install over USB from Chrome or Edge in a couple of minutes, and M-VAVE's own updater takes you back to stock. Most of the open source ones descend from Felucca. Two directories keep track of the whole field: the [FM-1 Firmware Hub](https://thefirmwarehub.com/) installs any open source firmware in one click, and the [FM1 firmware directory](https://fm1-editor.com/firmware/) lists every firmware with its status, latest version and install links.
+Many firmwares install over USB from Chrome or Edge, but installation and rollback methods vary. MiniD documents M-Flasher as its installation route; hardware testing confirmed that M-Flasher could restore stock V15 when the Firmware Hub could not. See the [MiniD installation and recovery guide](https://github.com/staxxsoftware/MiniD-FM1/blob/main/INSTALL-AND-RECOVERY.md). Most of the open source ones descend from Felucca. Two directories keep track of the whole field: the [FM-1 Firmware Hub](https://thefirmwarehub.com/) offers one-click installation for supported open source firmware, and the [FM1 firmware directory](https://fm1-editor.com/firmware/) lists every firmware with its status, latest version and install links.
 
 ### Open source
 
@@ -345,7 +345,7 @@ All of these install over USB from Chrome or Edge in a couple of minutes, and M-
 
 ## Firmware update and recovery
 
-Stock updates and every custom installer go over USB-MIDI SysEx. If a flash fails the device may not boot, and the only way back in without opening the case is the chip's mask-ROM USB download mode, which needs a small hardware dongle.
+Stock updates and many custom installers use USB-MIDI SysEx. Recovery methods depend on the installed bootloader and device state. If a flash fails and the device no longer boots, chip USB download mode may be needed; some recovery routes require additional hardware.
 
 - [fm1-linux-update](https://github.com/fuleo/fm1-linux-update) - Update stock V14 to V15 from Linux with verification, since M-VAVE only ships Windows and macOS updaters. MIT.
 - [fm1_flasher.py](https://github.com/aroum/fm1-custom-fw/blob/main/fm1_flasher.py) - Standalone CLI flasher and preset uploader from the fm1-custom-fw project.
