@@ -45,7 +45,7 @@ The FM-1 is a battery-powered, six-operator FM synthesizer with 32 algorithms, 2
 
 ## Custom firmware
 
-All of these install over USB from Chrome or Edge in a couple of minutes, and M-VAVE's own updater takes you back to stock. Most of the open source ones descend from Felucca. Two directories keep track of the whole field: the [FM-1 Firmware Hub](https://thefirmwarehub.com/) installs any open source firmware in one click, and the [FM1 firmware directory](https://fm1-editor.com/firmware/) lists every firmware with its status, latest version and install links.
+Many firmwares install over USB from Chrome or Edge, but installation and rollback methods vary. MiniD documents M-Flasher as its installation route; hardware testing confirmed that M-Flasher could restore stock V15 when the Firmware Hub could not. See the [MiniD installation and recovery guide](https://github.com/staxxsoftware/MiniD-FM1/blob/main/INSTALL-AND-RECOVERY.md). Most of the open source ones descend from Felucca. Two directories keep track of the whole field: the [FM-1 Firmware Hub](https://thefirmwarehub.com/) offers one-click installation for supported open source firmware, and the [FM1 firmware directory](https://fm1-editor.com/firmware/) lists every firmware with its status, latest version and install links.
 
 ### Open source
 
@@ -279,6 +279,7 @@ All of these install over USB from Chrome or Edge in a couple of minutes, and M-
 - [Compás](https://github.com/TexasRADIO/compas-firmware) - Latin rhythm section firmware by TexasRADIO for cumbia, salsa, merengue and bolero, with phrase-synced section cues and TR-727 percussion, in English and Spanish builds. Version 1.1, [installer](https://thebigbeat.app/compas/install/) and [browser player](https://thebigbeat.app/compas/play/). Uses BB1's loader. GPL-3.0-only.
 - [DX747](https://github.com/esbenvb/fm1-dx747) - Eight-part multitimbral DX7 module by esbenvb with layers, splits and scenes, 128 factory voices and DX7 cartridge import, built for MIDI; it replaces the stock sequencer, sampler and drum machine. One page holds the [web installer](https://esbenvb.github.io/fm1-dx747/#update), [editor](https://esbenvb.github.io/fm1-dx747/#configure) and [browser emulator](https://esbenvb.github.io/fm1-dx747/#device), plus a PDF manual. Keeps M-VAVE's update loader, so other firmware installs over it. Built on M-VAVE's open firmware. Version 0.1. GPL-3.0 with linking exception.
 - [Guru-600](https://github.com/MarcGoudy/guru-600) - Prophet-600 firmware by Marc Massé: 255 sounds (the Prophet-600's 100 factory programs, the free v2022 collection and 55 of its own), four tracks with sequencer, arpeggiator, morph and two insert effects each, a [web editor](https://marcgoudy.github.io/guru-600/editor/) in seven languages with a panel after the Prophet-600, and a Mac app. Version 1.0.2, [web installer](https://marcgoudy.github.io/guru-600/). Built on Felucca. GPL-3.0.
+- [MiniD](https://github.com/staxxsoftware/MiniD-FM1) - Three-oscillator subtractive synth by Staxx Software with factory and user presets, a two-bar sequencer, and a latchable arpeggiator. Includes a separate browser build for FM-1 Pocket Player. GPL-3.0-only.
 
 ### Closed source
 
@@ -344,7 +345,7 @@ All of these install over USB from Chrome or Edge in a couple of minutes, and M-
 
 ## Firmware update and recovery
 
-Stock updates and every custom installer go over USB-MIDI SysEx. If a flash fails the device may not boot, and the only way back in without opening the case is the chip's mask-ROM USB download mode, which needs a small hardware dongle.
+Stock updates and many custom installers use USB-MIDI SysEx. Recovery methods depend on the installed bootloader and device state. If a flash fails and the device no longer boots, chip USB download mode may be needed; some recovery routes require additional hardware.
 
 - [fm1-linux-update](https://github.com/fuleo/fm1-linux-update) - Update stock V14 to V15 from Linux with verification, since M-VAVE only ships Windows and macOS updaters. MIT.
 - [fm1_flasher.py](https://github.com/aroum/fm1-custom-fw/blob/main/fm1_flasher.py) - Standalone CLI flasher and preset uploader from the fm1-custom-fw project.
